@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>District Report</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .report-card {
+            border-radius: 15px;
+            border: none;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container mt-5">
+        <div class="card report-card p-4">
+            <h2 class="text-center mb-4 text-primary font-weight-bold">📍 District Wise Relief Report</h2>
+
+            <table class="table table-hover">
+                <thead class="table-primary">
+                    <tr>
+                        <th>District Name</th>
+                        <th>Total Victims Found</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for row in data %}
+                    <tr>
+                        <td><strong>{{ row[0] }}</strong></td>
+                        <td><span class="badge bg-danger p-2">{{ row[1] }}</span></td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+
+            <div class="text-center mt-3">
+                <a href="/" class="btn btn-outline-secondary">← Back to Home</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

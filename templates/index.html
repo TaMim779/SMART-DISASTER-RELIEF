@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Disaster Relief System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/all.min.css">
+    <style>
+        body {
+            background-color: #f4f7f6;
+        }
+
+        .card {
+            border: none;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .dashboard-header {
+            background: linear-gradient(135deg, #004e92, #000428);
+            color: white;
+            padding: 40px 0;
+            border-bottom-left-radius: 30px;
+            border-bottom-right-radius: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="dashboard-header text-center mb-5">
+        <h1>🚨 Smart Disaster Relief System</h1>
+        <p>Admin Dashboard for Relief & Aid Management</p>
+    </div>
+
+    <div class="container">
+        <div class="row text-center g-4 justify-content-center">
+
+            <div class="col-md-3">
+                <div class="card shadow p-3 border-0">
+                    <i class="fas fa-user-plus fa-3x text-danger mb-3"></i>
+                    <h4>Add Victim</h4>
+                    <p class="small text-muted">Register new victims</p>
+                    <a href="/add_victim" class="btn btn-danger mt-2">Go</a>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card shadow p-3 border-0">
+                    <i class="fas fa-box-open fa-3x text-success mb-3"></i>
+                    <h4>Add Items</h4>
+                    <p class="small text-muted">Update relief inventory</p>
+                    <a href="/add_item" class="btn btn-success mt-2">Go</a>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card shadow p-3 border-0">
+                    <i class="fas fa-hand-holding-heart fa-3x text-warning mb-3"></i>
+                    <h4>Distribute</h4>
+                    <p class="small text-muted">Assign relief to victims</p>
+                    <a href="/distribute" class="btn btn-warning text-white mt-2">Go</a>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card shadow p-3 border-0">
+                    <i class="fas fa-file-invoice fa-3x text-primary mb-3"></i>
+                    <h4>Reports</h4>
+                    <p class="small text-muted">District-wise analysis</p>
+                    <a href="/report" class="btn btn-primary mt-2 text-white">View</a>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card shadow p-3 border-0">
+                    <i class="fas fa-history fa-3x text-info mb-3"></i>
+                    <h4>History</h4>
+                    <p class="small text-muted">Check past distributions</p>
+                    <a href="/history" class="btn btn-info text-white mt-2">View</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="text-center mt-5 text-muted">
+            <small>© 2026 Disaster Management Portal | Bangladesh</small>
+        </div>
+    </div>
+
+</body>
+
+</html>
